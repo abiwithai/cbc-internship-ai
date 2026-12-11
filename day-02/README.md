@@ -1,10 +1,10 @@
 # Day 2: Data with pandas
 
-What I built: ...
+What I built: add the student data expoler 
 
-What it printed: ...
+What it printed: print the student data
 
-What I learned: ...
+What I learned: how to print the no of students list 
 
 ![output](output.png)
 
