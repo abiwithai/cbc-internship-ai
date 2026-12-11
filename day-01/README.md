@@ -1,10 +1,10 @@
 # Day 1: Set up Python, Colab and GitHub
 
-What I built: ...
+What I built: name,time and date 
 
-What it printed: ...
+What it printed: name,python version,date
 
-What I learned: ...
+What I learned: how to create this python program
 
 ![output](output.png)
 
