@@ -1,10 +1,10 @@
 # Day 7: Ready-made AI with Hugging Face
 
-What I built: ...
+What I built: A canteen review sentiment analysis model.
 
-What it printed: ...
+What it printed: Positive/negative sentiments and saved results in CSV.
 
-What I learned: ...
+What I learned: Pretrained models and Hugging Face pipelines.
 
 ![output](output_day7.png)
 
