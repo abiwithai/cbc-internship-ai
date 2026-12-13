@@ -1,10 +1,10 @@
 # Day 8: Prompting basics
 
-What I built: ...
+What I built: Three different AI prompts.
 
-What it printed: ...
+What it printed: AI responses and validated JSON output.
 
-What I learned: ...
+What I learned: Prompt engineering, zero-shot, few-shot and JSON.
 
 ![output](output_day8.png)
 
