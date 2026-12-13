@@ -1,10 +1,10 @@
 # Day 4: Is my model good? Evaluate it
 
-What I built: ...
+What I built: A Python model evaluation script.
 
-What it printed: ...
+What it printed: Confusion matrix, classification report and model performance.
 
-What I learned: ...
+What I learned: A Python model evaluation script.
 
 ![output](output_day4.png)
 
