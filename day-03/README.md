@@ -1,10 +1,10 @@
 # Day 3: Your first ML model
 
-What I built: ...
+What I built: my first ML model
 
-What it printed: ...
+What it printed: Accuracy and flower prediction.
 
-What I learned: ...
+What I learned: Basics of Decision Trees.
 
 ![output](output_day3.png)
 
