@@ -6,7 +6,7 @@ What it printed: ...
 
 What I learned: ...
 
-![output](output.png)
+![output](output_day5.png)
 
 ---
 <details><summary>Today's steps (the same as in your classroom)</summary>
@@ -25,7 +25,7 @@ What I learned: ...
 6. Check that day-05/model.joblib was created.
 7. Add a screenshot of the output and 3 lines on 'which measurement matters most' to README.
 8. Add *.joblib to .gitignore if the file is big.
-9. Finish `day-05/README.md`: 3 short lines (what you built, what it printed, one thing you learned) plus your answers to the steps above. Save the screenshot in the same folder as `output.png` and add the line `![output](output.png)`.
+9. Finish `day-05/README.md`: 3 short lines (what you built, what it printed, one thing you learned) plus your answers to the steps above. Save the screenshot in the same folder as `output_day5.png` and add the line `![output](output_day5.png)`.
 10. Save it on GitHub: `git add .` then `git commit -m "Day 5: Save, load and explain your model"` then `git push`. (No Git on this computer? On your repo page press Add file > Upload files, drop the files into the right folder and press Commit changes.)
 11. Open https://github.com/<your-username>/cbc-internship-ai/tree/main/day-05 and check your files are there. Copy that address, paste it in the Day 5 box below and press Send. Day 6 opens at once.
 12. Stuck? `ModuleNotFoundError` = run `pip install -r requirements.txt`. `python: command not found` = use `python3`. `No such file or directory` / `FileNotFoundError` = you are not in the repo folder: run `cd cbc-internship-ai` first. Still stuck: ask in the class Q&A with a screenshot.

@@ -6,7 +6,7 @@ What it printed: ...
 
 What I learned: ...
 
-![output](output.png)
+![output](output_day12.png)
 
 ---
 <details><summary>Today's steps (the same as in your classroom)</summary>
@@ -23,7 +23,7 @@ What I learned: ...
 4. Run it from the repo folder: `python project/search.py`. Colab: `!python project/search.py`.
 5. Read what it prints. No red error? Good. Take a screenshot of the output (Windows: Win + Shift + S, Mac: Cmd + Shift + 4).
 6. Try 'wifi password': which FAQ wins and why? Write it in README (hint: it is a tricky question).
-7. Finish `project/README.md`: 3 short lines (what you built, what it printed, one thing you learned) plus your answers to the steps above. Save the screenshot in the same folder as `output.png` and add the line `![output](output.png)`.
+7. Finish `project/README.md`: 3 short lines (what you built, what it printed, one thing you learned) plus your answers to the steps above. Save the screenshot in the same folder as `output_day12.png` and add the line `![output](output_day12.png)`.
 8. Save it on GitHub: `git add .` then `git commit -m "Day 12: Build the search engine"` then `git push`. (No Git on this computer? On your repo page press Add file > Upload files, drop the files into the right folder and press Commit changes.)
 9. Open https://github.com/<your-username>/cbc-internship-ai/tree/main/project and check your files are there. Copy that address, paste it in the Day 12 box below and press Send. Day 13 opens at once.
 10. Stuck? `ModuleNotFoundError` = run `pip install -r requirements.txt`. `python: command not found` = use `python3`. `No such file or directory` / `FileNotFoundError` = you are not in the repo folder: run `cd cbc-internship-ai` first. Still stuck: ask in the class Q&A with a screenshot.

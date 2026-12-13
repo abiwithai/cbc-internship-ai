@@ -6,7 +6,7 @@ What it printed: ...
 
 What I learned: ...
 
-![output](output.png)
+![output](output_day6.png)
 
 ---
 <details><summary>Today's steps (the same as in your classroom)</summary>
@@ -24,7 +24,7 @@ What I learned: ...
 5. Run it from the repo folder: `python day-06/spam.py`. Colab: `!python day-06/spam.py`.
 6. Read what it prints. No red error? Good. Take a screenshot of the output (Windows: Win + Shift + S, Mac: Cmd + Shift + 4).
 7. Add 3 messages of your own to the mine list and run again.
-8. Finish `day-06/README.md`: 3 short lines (what you built, what it printed, one thing you learned) plus your answers to the steps above. Save the screenshot in the same folder as `output.png` and add the line `![output](output.png)`.
+8. Finish `day-06/README.md`: 3 short lines (what you built, what it printed, one thing you learned) plus your answers to the steps above. Save the screenshot in the same folder as `output_day6.png` and add the line `![output](output_day6.png)`.
 9. Save it on GitHub: `git add .` then `git commit -m "Day 6: Spam or not? Text classification"` then `git push`. (No Git on this computer? On your repo page press Add file > Upload files, drop the files into the right folder and press Commit changes.)
 10. Open https://github.com/<your-username>/cbc-internship-ai/tree/main/day-06 and check your files are there. Copy that address, paste it in the Day 6 box below and press Send. Day 7 opens at once.
 11. Stuck? `ModuleNotFoundError` = run `pip install -r requirements.txt`. `python: command not found` = use `python3`. `No such file or directory` / `FileNotFoundError` = you are not in the repo folder: run `cd cbc-internship-ai` first. Still stuck: ask in the class Q&A with a screenshot.
