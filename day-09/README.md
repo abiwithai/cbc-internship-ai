@@ -1,10 +1,10 @@
 # Day 9: Embeddings and meaning search
 
-What I built: ...
+What I built: An AI-powered FAQ meaning search system.
 
-What it printed: ...
+What it printed: Best matching FAQs and similarity scores.
 
-What I learned: ...
+What I learned: Text embeddings, cosine similarity and word pieces.
 
 ![output](output_day9.png)
 
