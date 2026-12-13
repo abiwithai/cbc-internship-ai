@@ -1,10 +1,10 @@
 # Day 11: Plan the project
 
-What I built: ...
+What I built: An AI project plan with a 5-step flow.
 
-What it printed: ...
+What it printed: Project plan validation results (OK/Not OK).
 
-What I learned: ...
+What I learned: Project planning, workflow design and test cases.
 
 ![output](output_day11.png)
 
