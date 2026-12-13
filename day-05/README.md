@@ -1,10 +1,10 @@
 # Day 5: Save, load and explain your model
 
-What I built: ...
+What I built: A machine learning model using joblib.
 
-What it printed: ...
+What it printed: Predictions for 3 flowers and the most important measurement.
 
-What I learned: ...
+What I learned: Model saving, loading and feature importance.
 
 ![output](output_day5.png)
 
