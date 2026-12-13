@@ -1,10 +1,10 @@
 # Day 10: A tiny RAG: answer from your notes
 
-What I built: ...
+What I built: A simple RAG-based question-answering system.
 
-What it printed: ...
+What it printed: Answers, source line numbers and similarity scores.
 
-What I learned: ...
+What I learned: RAG, similarity scores and source verification.
 
 ![output](output_day10.png)
 
