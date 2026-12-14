@@ -1,10 +1,10 @@
 # Day 12: Build the search engine
 
-What I built: ...
+What I built: An AI-powered FAQ search engine.
 
-What it printed: ...
+What it printed: Top 3 matching answers with scores and source questions
 
-What I learned: ...
+What I learned: FAQ search, text embeddings and similarity scores.
 
 ![output](output_day12.png)
 
