@@ -1,10 +1,10 @@
 # Day 13: Add a web page with Streamlit
 
-What I built: ...
+What I built: An AI-powered FAQ web application.
 
-What it printed: ...
+What it printed: Answers, source references, similarity scores and unknown responses.
 
-What I learned: ...
+What I learned: Streamlit basics and UI testing.
 
 ![output](output_day13.png)
 
