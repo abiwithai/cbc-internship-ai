@@ -1,10 +1,10 @@
 # Day 15: Submit and demo day
 
-What I built: ...
+What I built: A complete AI FAQ project (v1.0).
 
-What it printed: ...
+What it printed: Release check results and project validation status.
 
-What I learned: ...
+What I learned: GitHub releases, version tagging and project presentation.
 
 ![output](output_day15.png)
 
