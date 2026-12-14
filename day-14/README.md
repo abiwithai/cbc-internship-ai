@@ -1,10 +1,10 @@
 # Day 14: Test, README and demo video
 
-What I built: ...
+What I built: Five automated tests for my AI FAQ system.
 
-What it printed: ...
+What it printed: Test results and validation output.
 
-What I learned: ...
+What I learned: Testing, documentation and project presentation.
 
 ![output](output_day14.png)
 
